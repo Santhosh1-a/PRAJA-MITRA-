@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: 'Poppins', sans-serif;
+  --color-gov-blue: #0056B3;
+  --color-gov-green: #28A745;
+  --color-gov-light: #F5F7FA;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* High Contrast Accessibility Mode */
+body.accessibility-mode {
+  font-size: 110%;
+  letter-spacing: 0.02em;
+}
+
+body.accessibility-mode img {
+  filter: contrast(110%);
+}
+
+/* Print styles for PDF/Print Receipt */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

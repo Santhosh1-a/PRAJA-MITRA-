@@ -1,0 +1,6 @@
+{
+  "name": "PrajaMitra - National Grievance Portal",
+  "description": "AI-Powered Public Complaint & Grievance System for rapid grievance registration, AI department routing, tracking, and resolution.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
